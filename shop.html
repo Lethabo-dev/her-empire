@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | HER EMPIRE</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">HER EMPIRE</a>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="login.html" id="login-link">Login</a>
+            <a href="cart.html">Cart</a>
+            <span id="user-email"></span>
+            <button id="logout-btn" hidden>Logout</button>
+        </nav>
+    </header>
+
+    <section class="shop-banner">
+        <p class="subtitle">THE HER EMPIRE COLLECTION</p>
+        <h1>Shop Your Ambition.</h1>
+        <p>Elevated essentials for women who own their individuality.</p>
+    </section>
+
+    <main class="shop-container">
+
+        <div class="shop-heading">
+            <h2>Explore Our Collection</h2>
+            <p>Find your next statement piece.</p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="All">All Products</button>
+            <button class="filter-btn" data-category="Hoodies">Hoodies</button>
+            <button class="filter-btn" data-category="T-shirts">T-shirts</button>
+            <button class="filter-btn" data-category="Sneakers">Sneakers</button>
+            <button class="filter-btn" data-category="Accessories">Accessories</button>
+        </div>
+
+        <!-- Product Status -->
+        <p id="shop-message" role="status"></p>
+
+        <!-- Products loaded dynamically from Firebase -->
+        <div id="product-grid" class="product-grid">
+            <p>Loading our collection...</p>
+        </div>
+
+    </main>
+
+    <footer>
+        <h3>HER EMPIRE</h3>
+        <p>Wear Your Ambition.</p>
+        <p>By Urban Threads</p>
+        <p>&copy; 2026 HER EMPIRE. All rights reserved.</p>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+    <script type="module" src="js/shop.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | HER EMPIRE</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <a href="index.html" class="logo">HER EMPIRE</a>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="login.html" id="login-link">Login</a>
+            <a href="cart.html">Cart</a>
+            <span id="user-email"></span>
+            <button id="logout-btn" hidden>Logout</button>
+        </nav>
+    </header>
+
+    <!-- Cart Banner -->
+    <section class="shop-banner">
+        <p class="subtitle">YOUR EMPIRE, YOUR STYLE</p>
+        <h1>Your Shopping Bag.</h1>
+        <p>Every statement piece brings you closer to your empire.</p>
+    </section>
+
+    <!-- Shopping Cart -->
+    <main class="cart-container" id="cart-content" hidden>
+
+        <div class="cart-heading">
+            <h2>Your Selected Pieces</h2>
+            <a href="shop.html" class="continue-shopping">
+                Continue Shopping
+            </a>
+        </div>
+
+        <p id="cart-message" role="status"></p>
+
+        <div class="cart-layout">
+
+            <!-- Cart Products -->
+            <section class="cart-products">
+
+                <div id="cart-items">
+                    <p>Loading your shopping bag...</p>
+                </div>
+
+            </section>
+
+            <!-- Order Summary -->
+            <aside class="order-summary">
+
+                <h2>Order Summary</h2>
+
+                <div class="summary-row">
+                    <span>Total Items</span>
+                    <span id="cart-count">0</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">R0.00</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Delivery</span>
+                    <span>Not included</span>
+                </div>
+
+                <div class="summary-total">
+                    <span>Total</span>
+                    <span id="cart-total">R0.00</span>
+                </div>
+
+                <button id="checkout-btn" class="checkout-btn" disabled>
+                    Proceed to Checkout
+                </button>
+
+                <p class="checkout-note">
+                    Confidence looks good on you.
+                </p>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <p id="cart-loading" role="status">
+        Checking your account...
+    </p>
+
+    <!-- Footer -->
+    <footer>
+        <h3>HER EMPIRE</h3>
+        <p>Wear Your Ambition.</p>
+        <p>By Urban Threads</p>
+        <p>&copy; 2026 HER EMPIRE. All rights reserved.</p>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+    <script type="module" src="js/cart.js"></script>
+
+</body>
+</html>
