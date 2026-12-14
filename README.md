@@ -37,7 +37,7 @@ This project was developed as part of my Full-Stack Web Development studies to d
 - Firebase Authentication
 - Cloud Firestore
 - Git and GitHub
-- Netlify (planned deployment)
+- Netlify (Hosting and deployment)
 - Visual Studio Code
 
 ## Product Categories
@@ -112,7 +112,13 @@ An internet connection is required for Firebase services.
 
 ## Live Website
 
-Netlify deployment link coming soon.
+## Live Website
+
+HER EMPIRE is officially deployed on Netlify.
+
+Live Store: https://astounding-clafoutis-cf7269.netlify.app
+
+GitHub Repository: https://github.com/Lethabo-dev/her-empire
 
 ## Future Improvements
 
